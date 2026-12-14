@@ -213,8 +213,6 @@ p + p, p + figure.mfig + p { margin-top: 0.75em; }
   text-decoration-color: rgba(29, 79, 140, 0.35); text-decoration-thickness: 1px;
   text-underline-offset: 0.18em; }
 :where(article) a:where(:not([class])):hover { text-decoration-color: var(--accent); }
-/* a secret link, which reads as ordinary text: <a class="secret" href="x.html">...</a> */
-a.secret { color: inherit; text-decoration: none; }
 
 /* a second h1 starts a new part of an index page; h3 is a subsection */
 article > h1 { font-size: 1.75rem; line-height: 1.2; margin: 2.8rem 0 1rem; scroll-margin-top: 1rem; }
